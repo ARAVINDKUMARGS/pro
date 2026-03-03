@@ -1,0 +1,35 @@
+
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 20px;
+  transition: background 0.3s, color 0.3s;
+}
+
+.light {
+  background: #f4f6f9;
+  color: #333;
+}
+
+.dark {
+  background: #1e1e2f;
+  color: #fff;
+}
+
+.blue {
+  background: #e3f2fd;
+  color: #0d47a1;
+}
+
+button {
+  padding: 8px 12px;
+  margin: 5px 0;
+  border: none;
+  cursor: pointer;
+}
+
+.theme-switcher {
+  position: fixed;
+  top: 10px;
+  right: 10px;
+}
